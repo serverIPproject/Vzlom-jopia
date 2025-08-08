@@ -1,0 +1,117 @@
+﻿<Page
+    x:Class="Vzlom_jopia.VzlomPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Vzlom_jopia"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid x:Name="MainGrid">
+        <TextBlock x:Name="Line1" Text="Начинаем взлом..." Margin="57,54,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line2" Text="Проверка жопы..." Margin="57,86,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line3" Text="Подбор конфигурации для взлома..." Margin="57,118,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line4" Text="1 Конфигураця не подошла" Margin="57,150,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line5" Text="2 Конфигураця не подошла" Margin="57,182,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line6" Text="3 Конфигураця не подошла" Margin="57,214,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line7" Text="Найдена правильная конфиурация!" Margin="57,246,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line8" Text="Идёт запрос на получение данных о жопе..." Margin="57,278,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line9" Text="Пакет 1/3 получен!" Margin="57,310,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line10" Text="Пакет 2/3 получен!" Margin="57,342,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line11" Text="Пакет 3/3 получен!" Margin="57,374,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line12" Text="Чтение пакетов..." Margin="57,406,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line13" Text="Подбор пароля..." Margin="57,438,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line14" Text="Пароль 12345678 не подошёл..." Margin="57,470,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line15" Text="Пароль 88888888 подходит!" Margin="57,502,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line16" Text="Ожидане ответа от пользывателя..." Margin="57,534,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <TextBlock x:Name="Line17" Text="Вы чувствуете давление в своей жопе?" Margin="57,566,0,0" FontSize="20" Opacity="0">
+            <TextBlock.RenderTransform>
+                <TranslateTransform X="-100"/>
+            </TextBlock.RenderTransform>
+        </TextBlock>
+
+        <Button x:Name="YesButton" Content="Да!" Margin="57,598,0,0" VerticalAlignment="Top" Height="53" Width="180" Click="YesButton_Click" Visibility="Collapsed"/>
+        <Button x:Name="NoButton" Content="Нет!" Margin="242,598,0,0" VerticalAlignment="Top" Height="53" Width="180" IsEnabled="False" Visibility="Collapsed"/>
+    </Grid>
+</Page>
